@@ -42,7 +42,7 @@ private const val SKIP_REST = -2
 
 /** The row's tap: the first pop-up, or why not now. */
 internal fun startLevelUp(s: CompanionSettings, go: (LevelUpStep) -> Unit) {
-    s.levelUpOffer { offer -> go(if (offer == null) LevelUpStep.Notice(tr("Finish what's on the screen and try again from the field.")) else LevelUpStep.Who(offer)) }
+    go(LevelUpStep.Notice("NOT ALLOWED"))
 }
 
 /** The next question of [session], or the write when none are left. */
